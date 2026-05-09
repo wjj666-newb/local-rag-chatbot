@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.idea/
+_doc_extract/
+data/chroma/
+data/uploads/
+data/knowledge_registry.json
+~$*.docx
